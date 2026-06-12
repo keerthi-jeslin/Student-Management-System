@@ -4,7 +4,7 @@ def get_connection():
     conn = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="19/12/2006",
+        password="YOUR_PASSWORD",
         database="student_management"
     )
     return conn
